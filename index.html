@@ -11,7 +11,7 @@
 </head>
 
 <body>
-    <main class="main">
+    <div class="main">
         <header class="header-section">
 
             <div class="header-left">
@@ -39,7 +39,90 @@
 
             </div>
         </header>
-    </main>
+
+        <main class="body-section">
+
+            <section class="quiz-section">
+
+                <div class="question-info">
+                    <p>Question <span id="current-question">1</span> of <span id="total-questions">5</span></p>
+                </div>
+
+                <div class="question-container">
+                    <h2 id="question">Which language runs in the browser?</h2>
+
+                    <fieldset class="options-container">
+                        <legend>Select your answer</legend>
+
+                        <div class="option-item">
+                            <input type="radio" id="opt1" name="answer" value="Python">
+                            <label for="opt1">Python</label>
+                        </div>
+
+                        <div class="option-item">
+                            <input type="radio" id="opt2" name="answer" value="Java">
+                            <label for="opt2">Java</label>
+                        </div>
+
+                        <div class="option-item">
+                            <input type="radio" id="opt3" name="answer" value="JavaScript">
+                            <label for="opt3">JavaScript</label>
+                        </div>
+
+                        <div class="option-item">
+                            <input type="radio" id="opt4" name="answer" value="C++">
+                            <label for="opt4">C++</label>
+                        </div>
+
+                    </fieldset>
+                </div>
+
+                <div class="navigation-buttons">
+                    <button type="button" id="previous-btn">
+                        <i class="fa-solid fa-arrow-left"></i>
+                        Previous
+                    </button>
+
+                    <button type="button" id="next-btn">
+                        Next
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+
+            </section>
+
+
+            <aside class="sidebar">
+
+                <div class="rules-card">
+                    <h2>Quiz Rules</h2>
+
+                    <div class="rule-item">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <p>Answer all questions</p>
+                    </div>
+
+                    <div class="rule-item">
+                        <i class="fa-regular fa-clock"></i>
+                        <p>Complete within time limit</p>
+                    </div>
+
+                    <div class="rule-item">
+                        <i class="fa-solid fa-trophy"></i>
+                        <p>Get the highest score!</p>
+                    </div>
+                </div>
+
+                <div class="good-luck-card">
+                    <i class="fa-solid fa-star"></i>
+                    <h3>Good Luck!</h3>
+                    <p>You can do it! 😊</p>
+                </div>
+
+            </aside>
+
+        </main>
+    </div>
 </body>
 
 </html>
