@@ -1,0 +1,78 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Times New Roman", Times, serif;
+  min-height: 100vh;
+  background-color: #eaf4ff;
+  padding: 30px;
+}
+
+.main {
+  max-width: 1100px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.header-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.brain-image {
+  height: 50px;
+  width: 50px;
+  object-fit: cover;
+}
+
+.header-text h1 {
+  font-size: 26px;
+  color: #1e293b;
+  margin-bottom: 5px;
+}
+
+.header-text p {
+  font-size: 14px;
+  color: #64748b;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.score-section,
+.timer-section {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.score-section {
+  background-color: #fff7e6;
+  color: #d97706;
+}
+
+.timer-section {
+  background-color: #fee2e2;
+  color: #dc2626;
+}
