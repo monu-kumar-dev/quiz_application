@@ -76,3 +76,170 @@ body {
   background-color: #fee2e2;
   color: #dc2626;
 }
+
+.body-section {
+  display: flex;
+  gap: 25px;
+  padding-top: 25px;
+}
+
+.quiz-section {
+  flex: 2;
+  padding: 20px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
+
+.question-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  color: #64748b;
+  font-size: 15px;
+}
+
+.progress-container {
+  width: 100%;
+  height: 8px;
+  background-color: #e2e8f0;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 25px;
+}
+
+.progress-bar {
+  width: 20%;
+  height: 100%;
+  background-color: #3b82f6;
+  border-radius: 10px;
+}
+
+.question-container h2 {
+  font-size: 22px;
+  color: #1e293b;
+  margin-bottom: 20px;
+}
+
+.options-container {
+  border: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.options-container legend {
+  font-size: 15px;
+  color: #64748b;
+  margin-bottom: 12px;
+}
+
+.option-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.option-item:hover {
+  background-color: #eff6ff;
+  border-color: #3b82f6;
+}
+
+.option-item input {
+  cursor: pointer;
+  accent-color: #2563eb;
+}
+
+.option-item label {
+  width: 100%;
+  cursor: pointer;
+  color: #334155;
+  font-size: 16px;
+}
+
+.navigation-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 25px;
+}
+
+.navigation-buttons button {
+  padding: 11px 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: #2563eb;
+  color: #ffffff;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.navigation-buttons button:hover {
+  background-color: #1d4ed8;
+}
+
+#previous-btn {
+  background-color: #e2e8f0;
+  color: #334155;
+}
+
+#previous-btn:hover {
+  background-color: #cbd5e1;
+}
+
+.sidebar {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.rules-card,
+.good-luck-card {
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+}
+
+.rules-card h2 {
+  font-size: 20px;
+  color: #1e293b;
+  margin-bottom: 20px;
+}
+
+.rule-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+  color: #475569;
+  font-size: 14px;
+}
+
+.rule-item i {
+  color: #2563eb;
+}
+
+.good-luck-card {
+  text-align: center;
+  background-color: #eff6ff;
+  color: #2563eb;
+}
+
+.good-luck-card i {
+  font-size: 25px;
+  margin-bottom: 12px;
+}
+
+.good-luck-card h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.good-luck-card p {
+  color: #64748b;
+}
